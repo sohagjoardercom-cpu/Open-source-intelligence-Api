@@ -1,0 +1,6 @@
+{
+  "name": "Crawlcraft",
+  "description": "Open-source AI-powered SEO automation platform with Gemini API, technical website auditing, keyword research, Google Search Console analytics, and GitHub Actions workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
